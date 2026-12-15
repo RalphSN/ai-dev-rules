@@ -1,6 +1,6 @@
 ---
 name: bookshelf-portal
-description: 建立或更新「擬真書櫃」風格的個人入口網站（預設 three.js 3D 書櫃，另有 2D 版）：每個子網站是一本書，厚度依內容量計算，書背燙金直排書名與閱讀進度線，滑鼠停留顯示說明欄，點選後書抽出、在空中轉成 3D 封面、翻開封面與扉頁再跳轉。Apple 用色與字體、單一 index.html、可直接放 GitHub Pages。使用者要做入口頁、首頁、網站目錄、課程書櫃、「像 Vibe-Coding 首頁那樣的入口」，或要把新網站加進書櫃時使用；完成一部「著作」（本地課程網站）後也一定要用。Notion 的「知識卷軸」不上書櫃。
+description: 建立或更新「擬真書櫃」風格的個人入口網站（預設 three.js 3D 書櫃，另有 2D 版）：每個子網站是一本書，厚度依內容量計算，書背燙金直排書名與閱讀進度線，滑鼠停留顯示說明欄，點選後書抽出、在空中轉成 3D 封面、翻開封面與扉頁再跳轉。Apple 用色與字體、單一 index.html、可直接放 GitHub Pages。使用者要做入口頁、首頁、網站目錄、課程書櫃、「像 bookshelf 首頁那樣的入口」，或要把新網站加進書櫃時使用；完成一部「著作」（本地課程網站）後也一定要用。Notion 的「知識卷軸」不上書櫃。
 ---
 
 # 書櫃入口網站
@@ -8,8 +8,8 @@ description: 建立或更新「擬真書櫃」風格的個人入口網站（預�
 一頁就是一個書櫃：子網站是書，點書就「抽出 → 翻開 → 進站」。給自己用的入口，不是行銷頁，所以沒有 hero、標語、卡片牆。
 
 參考實作（2026-10-08）：
-- 3D 書櫃是首頁：`Vibe-Coding/index.html`，副本在 [assets/template-3d.html](assets/template-3d.html)。用 three.js（import map 固定 `0.169.0`）。
-- 2D 書櫃是備用版：`Vibe-Coding/index-2d.html`，副本在 [assets/template.html](assets/template.html)。
+- 3D 書櫃是首頁：`bookshelf/index.html`，副本在 [assets/template-3d.html](assets/template-3d.html)。用 three.js（import map 固定 `0.169.0`）。
+- 2D 書櫃是備用版：`bookshelf/index-2d.html`，副本在 [assets/template.html](assets/template.html)。
 
 新入口從副本開始改，不要從零寫。3D 版是預設；使用者要求輕量或不用 WebGL 時才用 2D 版。
 
