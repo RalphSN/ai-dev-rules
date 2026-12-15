@@ -15,6 +15,8 @@
 - `install.ps1`：Codex 與 Antigravity 安裝時自動移除舊版裝過的 hook、rules、子代理（只刪有 build 標記的檔案），並從 `hooks.json`、`config.toml`、`antigravity-cli/settings.json` 拿掉 ai-dev-rules 的項目；都先備份，你自己的設定不動。
 - `verify.ps1`：檢查 `dist/codex`、`dist/antigravity` 只有規範本文與 skills。
 - `build.ps1`、`verify.ps1`：同步上一層 `.claude/` 前先檢查上一層是否為 git repo，避免 `ai-dev-rules` 獨立 clone 在家目錄時誤寫 `~/.claude`。
+- 課程視覺化優先：`domain-education-content`、`course-web-neo-brutalism`、`course-lesson` 要求能用圖、動畫或互動視覺化輔助理解的地方都要用（SVG、Canvas、程式碼產生的圖、逐步模擬器）；真實機制能做動畫就做，並可自寫新元件。
+- `bookshelf-portal`：參考路徑由 `Vibe-Coding/` 更新為獨立 repo `bookshelf/`。
 
 ### Added
 
